@@ -1,8 +1,74 @@
-body {
+* {
     box-sizing: border-box;
-    text-align: center;
+    margin: 0;
+    padding: 0;
 }
 
+
+body {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+
+}
+
+header {
+    position: relative;
+    background-image: url(../images/bg.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    min-height: 450px;
+    display: block;
+}
+
+header div {
+    display: inline-block;
+    vertical-align: middle;
+    width: 90%;                 
+}
+
+header::after {
+    content: "";
+    display: inline-block;
+    height: 450px;
+    vertical-align: middle;
+    width: 0;
+}
+
+header h1,
+header p
+{
+    display: block;
+    padding: 18px;
+
+}
+
+h1 {
+    font-size: initial;
+    font-weight: bold;
+    font-size: 2em;
+}
+
+p {
+    font-size: 1.1em;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+    background-color: #333;
+    padding: 1em 2em;
+    border: 1px solid #666;
+    font-size: 1.1em;
+    margin: 0.5em 0;
+    display: inline-block;
+}
+
+header a:hover {
+    background-color: white;
+    color: #333;
+}
 
 ul {
     list-style: none;
