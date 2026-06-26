@@ -133,8 +133,8 @@ ul {
 
 .parrent {
     font-size: 0;
-    height: 300px;
     color: white;
+    overflow: hidden; /* Єдиний варіант який я знайшов щоб зробити блоки подібно до того як в макеті, не використовуючи флекс, це зробити через великий падінг з маржином, задавши хіден в оверфлоу батьківського тега і медіа запит*/
 }
 
 .bgbl {
@@ -165,11 +165,42 @@ ul {
     height: 100%;
     font-size: 1rem;
     vertical-align: top;
-    min-width: 350px;
+    padding-bottom: 9999px;
+    margin-bottom: -9999px;
 }
 
-@media (max-width: 395px) {
+@media (max-width: 768px) {
     .inb {
         width: 100%;
+        margin: inherit;
+        padding: inherit;
     }
+
+}
+
+footer {
+    background-color: black;
+    font-size: 0;
+}
+
+.ppt {
+    padding-top: 35.2px;
+}
+.ppb {
+    padding-bottom: 35.2px;;
+}
+
+.fp {
+    display: inline-block;
+    color: white;
+    font-size: 1.1rem;
+    width: 50%;
+    min-width: 370px;
+}
+.marparbot {
+    margin-bottom: 20px;
+}
+.fp a {
+    text-decoration: none;
+    color:#2690d4;
 }
