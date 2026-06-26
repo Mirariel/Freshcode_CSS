@@ -20,7 +20,7 @@ header {
     background-position: center;
     color: white;
     min-height: 450px;
-    display: block;
+
 }
 
 header div {
@@ -37,8 +37,7 @@ header::after {
     width: 0;
 }
 
-header h1,
-header p
+.headcont
 {
     display: block;
     padding: 18px;
@@ -51,12 +50,37 @@ h1 {
     font-size: 2em;
 }
 
+section {
+    padding: 35.2px;
+}
+
 p {
     font-size: 1.1em;
 }
 
 h2 {
+    color: #333;
+    font-size: 1.5em;
+    font-weight: bold;
+}
 
+.contentSection {
+    background-color: #eaeaea;
+    padding: 0 0 35px;
+}
+
+.hcont {
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 26px;
+}
+
+.pdis {
+    display: inline-block;
+    text-align: center;
+    width: 40%;
+    vertical-align: middle;
+    margin: 0 20px;
 }
 
 header a {
