@@ -39,7 +39,6 @@ header::after {
 
 .headcont
 {
-    display: block;
     padding: 18px;
 
 }
@@ -48,10 +47,6 @@ h1 {
     font-size: initial;
     font-weight: bold;
     font-size: 2em;
-}
-
-section {
-    padding: 35.2px;
 }
 
 p {
@@ -134,4 +129,47 @@ ul {
 .section2 {
     padding: 35px;
     background-color: white;
+}
+
+.parrent {
+    font-size: 0;
+    height: 300px;
+    color: white;
+}
+
+.bgbl {
+    background-color: #2690d4;
+}
+
+.hsecpa {
+   padding: 60px 0 25px;
+   font-size: 27px;
+   font-weight: bold;
+}
+
+.psecpa
+{
+    padding: 18px 40px;
+}
+
+.apsecpa
+{
+    padding: 18px 0 35px;
+    text-decoration: none;
+    color: white;
+}
+
+.inb {
+    display: inline-block;
+    width: 50%;
+    height: 100%;
+    font-size: 1rem;
+    vertical-align: top;
+    min-width: 350px;
+}
+
+@media (max-width: 395px) {
+    .inb {
+        width: 100%;
+    }
 }
