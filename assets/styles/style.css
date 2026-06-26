@@ -64,7 +64,7 @@ h2 {
     font-weight: bold;
 }
 
-.contentSection {
+.section1 {
     background-color: #eaeaea;
     padding: 0 0 35px;
 }
@@ -129,4 +129,9 @@ header a:hover {
 
 ul {
     list-style: none;
+}
+
+.section2 {
+    padding: 35px;
+    background-color: white;
 }
